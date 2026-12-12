@@ -16,7 +16,7 @@
 - 🔭 I build full-stack apps with **React**, **Next.js**, **Node.js**, **Go**, **PostgreSQL**  
 - ✍️ I write tech blogs on [Medium](https://medium.com/@mgshamalidilrukshi)  
 - 📚 I love coding challenges on [HackerRank](https://www.hackerrank.com/mgshamalidilruk1)  
-- 🌐 Portfolio: [shanu-portfolio.vercel.app](https://shanu-portfolio-fawn.vercel.app/))  
+- 🌐 Portfolio: [shanu-portfolio.vercel.app](https://shanu-portfolio-fawn.vercel.app/)  
 - 📫 Email: **mgshamalidilrukshi@gmail.com**
 
 ---
